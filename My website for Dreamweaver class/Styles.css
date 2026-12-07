@@ -1,0 +1,160 @@
+/*main font colors for my website Summit Blush #EF955F, Warm Cream #F5E6C8, and orange #BE571B */
+
+/* details for header content */
+header {
+    margin-top: 16px;
+    margin-right: 16px;
+    margin-bottom: 16px;
+    margin-left: 16px;
+    padding-top: 0px;
+}
+
+/*font and font weight for navbar*/
+.navbar-nav.mx-auto .nav-item .nav-link {
+	font-family: Unbounded;
+    font-weight: 500;
+
+}
+	/* Background color for navbar and dropdown menus */
+.navbar-custom, .navbar-custom .dropdown-menu {
+    background-color: #000000;
+}
+
+/* Text color for navbar and dropdown menus */
+.navbar-custom .navbar-brand, .navbar-custom .navbar-text,
+.navbar-custom .navbar-nav .nav-link,
+.navbar-custom .dropdown-item {
+    color: #ecf0f1;
+}
+
+/* Background and text colors for current page link and links on hover and focus */
+.navbar-custom .nav-item.active .nav-link,
+.navbar-custom .nav-item:hover .nav-link,
+.navbar-custom .nav-item:focus .nav-link,
+.navbar-custom .dropdown-item:hover, 
+.navbar-custom .dropdown-item:focus {
+    background-color: #EF955F;
+    color: #fff;
+}
+
+/* Border and text colors for menu icon on small screens */
+.custom-toggler.navbar-toggler {
+    border-color: #9D4918;
+    color: #9D4918;
+}
+
+/* Hamburger icon - use same rgb values as previous rule for stroke */
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(236,240,241,1.00)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+
+}
+
+/*Styles for logo img */
+.navbar.navbar-expand-lg.navbar-custom .navbar-brand img {
+    margin-left: 8px;
+    margin-top: 3px;
+}
+
+/* details for H1 header content */
+h1 {
+    font-family: "Beyond The Mountains";
+    font-size: 5.5em;
+    text-align: center;
+    font-weight: 200;
+    text-decoration: none;
+    color: #BE571B;
+    margin-top: 10px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    padding-top: 37px;
+    padding-right: 37px;
+    padding-bottom: 37px;
+    padding-left: 37px;
+}
+
+/* details for H2 headings content for Full Stack Developer tagline */
+h2 {
+    font-family: Unbounded;
+    text-align: center;
+    font-size: 2.5em;
+    font-weight: 400;
+    color: #F8F8F8;
+}
+
+/* details for H3 headings content */
+h3 {
+    font-family: Merriweather;
+    font-weight: 600;
+    text-align: center;
+    color: #000000;
+    font-size: x-large;
+}
+
+/* details for paragraph content */
+p {
+    font-family: Merriweather;
+    font-weight: bolder;
+}
+
+/* details for h2 content for the hobbies list*/
+body section h2 {
+    color: #000000;
+    font-family: Merriweather;
+    font-weight: 600;
+    text-align: center;
+    font-size: x-large;
+}
+
+
+
+/* details for body content */
+body {
+    background-image: -webkit-linear-gradient(270deg,rgba(0,0,0,0.87) 0%,rgba(0,0,0,0.60) 100%), url(images/bailey-zindel-NRQV-hBF10M-unsplash.jpg);
+    background-image: -moz-linear-gradient(270deg,rgba(0,0,0,0.87) 0%,rgba(0,0,0,0.60) 100%), url(images/bailey-zindel-NRQV-hBF10M-unsplash.jpg);
+    background-image: -o-linear-gradient(270deg,rgba(0,0,0,0.87) 0%,rgba(0,0,0,0.60) 100%), url(images/bailey-zindel-NRQV-hBF10M-unsplash.jpg);
+    background-image: linear-gradient(180deg,rgba(0,0,0,0.87) 0%,rgba(0,0,0,0.60) 100%), url(images/bailey-zindel-NRQV-hBF10M-unsplash.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Merriweather;
+    font-weight: 300;
+    font-size: small;
+}
+
+/* details for Section content */
+section {
+    background-color: #F5E6C8;
+    border-radius: 15px;
+    width: 45%;
+    padding-left: 2%;
+    padding-right: 2%;
+    float: left;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    margin-left: 2%;
+    margin-right: 3%;
+    margin-top: 33px;
+    margin-bottom: 33px;
+}
+
+/* details for list content */
+ul {
+    font-family: Merriweather;
+    font-weight: bolder;
+}
+
+/* details for footer content */
+footer {
+    border-radius: 15px 12px 12px;
+    float: none;
+    clear: both;
+    background-image: -webkit-linear-gradient(270deg,rgba(84,172,163,0.00) 0%,rgba(84,172,163,1.00) 100%);
+    background-image: -moz-linear-gradient(270deg,rgba(84,172,163,0.00) 0%,rgba(84,172,163,1.00) 100%);
+    background-image: -o-linear-gradient(270deg,rgba(84,172,163,0.00) 0%,rgba(84,172,163,1.00) 100%);
+    background-image: linear-gradient(180deg,rgba(84,172,163,0.00) 0%,rgba(84,172,163,1.00) 100%);
+    text-align: center;
+    color: #FFFFFF;
+    padding-top: 17px;
+    height: 4em;
+    padding-bottom: 17px;
+}
